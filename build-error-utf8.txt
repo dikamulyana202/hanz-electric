@@ -1,0 +1,914 @@
+﻿
+> hanz-elektrik-temp@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : 
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (:String) []  
+  , RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+> Build error occurred
+Error: Turbopack build failed 
+with 12 errors:
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Facebook doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Facebook was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-client] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Facebook doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Facebook was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-ssr] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Foot
+er.tsx:2:1
+Export Facebook doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m2 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mPhone[0m, 
+[33mMapPin[0m, 
+[33mMail[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m 
+{ footerQuickLinks } 
+[36mfrom[0m 
+[32m"@/data/navigation"[0m;
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+
+The export Facebook was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+Footer.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Hero
+Section.tsx:3:1
+Export Facebook doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mImage[0m [36mfrom[0m 
+[32m"next/image"[0m;
+  [90m2 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mWrench[0m, 
+[33mPlug[0m, [33mPhone[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m 
+[36mdefault[0m 
+[36mfunction[0m 
+[33mHeroSection[0m() {
+
+The export Facebook was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+HeroSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Instagram doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Instagram was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-client] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Instagram doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Instagram was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-ssr] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Foot
+er.tsx:2:1
+Export Instagram doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m2 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mPhone[0m, 
+[33mMapPin[0m, 
+[33mMail[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m 
+{ footerQuickLinks } 
+[36mfrom[0m 
+[32m"@/data/navigation"[0m;
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+
+The export Instagram was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+Footer.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Hero
+Section.tsx:3:1
+Export Instagram doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mImage[0m [36mfrom[0m 
+[32m"next/image"[0m;
+  [90m2 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mWrench[0m, 
+[33mPlug[0m, [33mPhone[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m 
+[36mdefault[0m 
+[36mfunction[0m 
+[33mHeroSection[0m() {
+
+The export Instagram was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+HeroSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Linkedin doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Linkedin was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-client] 
+(ecmascript).
+Did you mean to import Link?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Cont
+actSection.tsx:5:1
+Export Linkedin doesn't exist 
+in target module
+  [90m 3 |[0m 
+[36mimport[0m { useState, 
+[33mFormEvent[0m } 
+[36mfrom[0m [32m"react"[0m;
+  [90m 4 |[0m 
+[36mimport[0m [33mLink[0m 
+[36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m 5 |[0m 
+[36mimport[0m {
+  [90m   |[0m 
+[31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 6 |[0m   
+  [33mMapPin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 7 |[0m   
+  [33mPhone[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   
+  [33mClock[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   
+  [33mMail[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m   
+  [33mFacebook[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 |[0m   
+  [33mInstagram[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m12 |[0m   
+  [33mLinkedin[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m13 |[0m   
+  [33mMessageCircle[0m,
+  [90m   |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m14 |[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^
+^^^^^^^^^^^^^^^^[0m
+  [90m15 |[0m 
+[36mimport[0m { 
+[33mInput[0m } [36mfrom[0m 
+[32m"@/components/ui/input"[0
+m;
+  [90m16 |[0m 
+[36mimport[0m { 
+[33mTextarea[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/textarea"[0m;
+  [90m17 |[0m 
+[36mimport[0m { 
+[33mButton[0m } 
+[36mfrom[0m [32m"@/component
+s/ui/button"[0m;
+
+The export Linkedin was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-ssr] 
+(ecmascript).
+Did you mean to import Link?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+ContactSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Foot
+er.tsx:2:1
+Export Linkedin doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m2 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mPhone[0m, 
+[33mMapPin[0m, 
+[33mMail[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m 
+{ footerQuickLinks } 
+[36mfrom[0m 
+[32m"@/data/navigation"[0m;
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+
+The export Linkedin was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Link?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+Footer.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+./src/components/organisms/Hero
+Section.tsx:3:1
+Export Linkedin doesn't exist 
+in target module
+  [90m1 |[0m [36mimport[0m 
+[33mImage[0m [36mfrom[0m 
+[32m"next/image"[0m;
+  [90m2 |[0m [36mimport[0m 
+[33mLink[0m [36mfrom[0m 
+[32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m 
+[36mimport[0m { 
+[33mZap[0m, [33mWrench[0m, 
+[33mPlug[0m, [33mPhone[0m, 
+[33mFacebook[0m, 
+[33mInstagram[0m, 
+[33mLinkedin[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m [36mimport[0m 
+{ [33mPHONE_DISPLAY[0m } 
+[36mfrom[0m [32m"@/constants
+/whatsapp"[0m;
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m 
+[36mdefault[0m 
+[36mfunction[0m 
+[33mHeroSection[0m() {
+
+The export Linkedin was not 
+found in module [project]/node_
+modules/lucide-react/dist/esm/l
+ucide-react.mjs [app-rsc] 
+(ecmascript).
+Did you mean to import Link?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/organisms/
+HeroSection.tsx
+    ./src/components/templates/
+HomeTemplate.tsx
+    ./src/app/page.tsx
+
+
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/Footer.tsx:2:1)
+    at <unknown> (./src/compone
+nts/organisms/HeroSection.tsx:3
+:1)
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/Footer.tsx:2:1)
+    at <unknown> (./src/compone
+nts/organisms/HeroSection.tsx:3
+:1)
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/ContactSection.ts
+x:5:1)
+    at <unknown> (./src/compone
+nts/organisms/Footer.tsx:2:1)
+    at <unknown> (./src/compone
+nts/organisms/HeroSection.tsx:3
+:1)
